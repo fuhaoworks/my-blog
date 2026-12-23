@@ -1,0 +1,41 @@
+baseURL = "https://fuhao.tech"
+locale = "zh-cn"
+title = "Step By Step"
+theme = "yinyang"
+enableRobotsTXT = true
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.highlight]
+    guessSyntax = true
+    noClasses = true
+    style = "bw"
+    tabWidth = 2
+
+[permalinks]
+  post = "/blog/:title/"
+
+[author]
+  name = "付浩"
+  homepage = "https://fuhao.tech"
+
+[params]
+description = "Lost is beginning."
+mainSections = ["posts"]
+headTitle = "Step By Step"
+# disqus = "joway" # disqus account name
+# extraHead = '<script async src="https://www.googletagmanager.com/gtag/js?id=UA-xxx"></script>'
+lazyImage = true
+
+[[params.socials]]
+name = "About Me"
+link = "/posts/about/"
+[[params.socials]]
+name = "Github"
+link = "https://github.com/hackstepz"
+postHeaderContent = ""
+postFooterContent = "<a href=\"https://beian.miit.gov.cn/\">鲁ICP备2021041442号-1</a>"
+# extraCSSFiles = ["css/foo.css", "css/bar.css"]
+extraCSSFiles = []
